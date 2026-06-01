@@ -140,6 +140,16 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Eksamen-C++.cpp" />
+    <ClCompile Include="LegkovyiOglad.cpp" />
+    <ClCompile Include="Nespravnosti.cpp" />
+    <ClCompile Include="TechObslugovuvannya.cpp" />
+    <ClCompile Include="VantazhnyiOglad.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="LegkovyiOglad.h" />
+    <ClInclude Include="Nespravnosti.h" />
+    <ClInclude Include="TechObslugovuvannya.h" />
+    <ClInclude Include="VantazhnyiOglad.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
