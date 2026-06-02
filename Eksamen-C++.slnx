@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Eksamen-C++/Eksamen-C++.vcxproj" />
+  <Project Path="Eksamen-C++/Eksamen-C++.vcxproj" Id="07e95fda-4fc9-4f12-aba4-d5d8caea1937" />
 </Solution>

@@ -1,5 +1,11 @@
 #pragma once
-class Nespravnosti
-{
-};
+#include "TechObslugovuvannya.h"
 
+class Nespravnosti : public TechObslugovuvannya
+{
+public:
+    string nazvaNespravnosti;
+    string opis;
+
+    void show();
+};
