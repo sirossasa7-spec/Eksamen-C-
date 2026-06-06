@@ -3,11 +3,13 @@
 
 class LegkovyiOglad : public TechObslugovuvannya
 {
-public:
+private:
     string vyd;
     int rik;
     int probig;
     string period;
 
+public:
+    void input();
     void show();
 };

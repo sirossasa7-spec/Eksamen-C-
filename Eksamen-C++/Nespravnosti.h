@@ -3,9 +3,11 @@
 
 class Nespravnosti : public TechObslugovuvannya
 {
-public:
+private:
     string nazvaNespravnosti;
     string opis;
 
+public:
+    void input();
     void show();
 };

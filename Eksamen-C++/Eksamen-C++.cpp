@@ -1,7 +1,14 @@
-﻿#include <iostream>
+﻿#include "LegkovyiOglad.h"
 
 int main()
 {
-    std::cout << "Hello World!\n";
-}
+    LegkovyiOglad car;
 
+    car.input();
+
+    cout << "\n===== ІНФОРМАЦІЯ =====\n";
+
+    car.show();
+
+    return 0;
+}
